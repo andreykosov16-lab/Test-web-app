@@ -1,0 +1,16 @@
+body {
+  font-family: system-ui, sans-serif;
+  background: #f4f4f5;
+}
+
+main {
+  max-width: 400px;
+  margin: 40px auto;
+  padding: 24px;
+  background: white;
+  border-radius: 8px;
+}
+
+button { cursor: pointer; }
+
+.done { text-decoration: line-through; }
